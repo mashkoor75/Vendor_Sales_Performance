@@ -22,7 +22,7 @@ Interactive dashboards for visualization and reporting.
 Insights for identifying high/low-performing vendors.
 
 
-**Learning Outcomes** 
+#**Learning Outcomes** 
 
 Hands-on experience in data cleaning, SQL, and EDA.
 
